@@ -1,0 +1,14 @@
+{
+  "name": "cronmaster",
+  "version": "1.0.0",
+  "description": "Visual cron expression builder with human-readable explanations and next execution preview. Build, validate, and understand cron schedules effortlessly.",
+  "main": "api/process.js",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "vercel-build": "echo 'Build complete'"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
